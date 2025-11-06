@@ -1,0 +1,2 @@
+# rido
+rido biasa
